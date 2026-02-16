@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1 class="display-4">Welcome to B&B Airport Hostel!</h1>
+    <p class="lead">Conveniently located near the airport, offering comfortable rooms and a warm atmosphere.</p>
+    <hr class="my-4">
+    <p>Checking availability is easy on Booking.com, or book directly with us for the best rates.</p>
+    <div class="text-center">
+        <a class="btn btn-warning btn-lg m-2" href="https://www.booking.com/hotel/cr/casa-maria-aeropuerto.es.html?aid=311839&label=casa-maria-aeropuerto-oeGZdxCSzreDAqIViWd7mwS630496344137%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atikwd-184748519562%3Alp9011913%3Ali%3Adec%3Adm%3Appccp%3DUmFuZG9tSVYkc2RlIyh9YcUc3ZfdbbfEuXomSVxn0TU-Share-oAvHgM3%401770942462&sid=44c8300e11e8762bea0a26100565b0ea&dest_id=-1105982&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1771254090&srpvid=9e6069a482090740&type=total&ucfs=1&" target="_blank" role="button">Check Availability on Booking.com</a>
+        <a class="btn btn-primary btn-lg m-2" href="{{ url_for('booking') }}" role="button">Direct Reservation</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <h2>Cosy Rooms</h2>
+            <p>Our rooms are designed for comfort and relaxation after a long flight.</p>
+            <p><a class="btn btn-secondary" href="{{ url_for('gallery') }}" role="button">View Gallery &raquo;</a></p>
+        </div>
+        <div class="col-md-4">
+            <h2>Location</h2>
+            <p>Just minutes away from the terminal. We offer shuttle services upon request.</p>
+            <p><a class="btn btn-secondary" href="{{ url_for('contact') }}" role="button">Find Us &raquo;</a></p>
+        </div>
+        <div class="col-md-4">
+            <h2>Great Value</h2>
+            <p>Enjoy affordable rates without compromising on quality or service.</p>
+            <p><a class="btn btn-secondary" href="{{ url_for('booking') }}" role="button">Book Now &raquo;</a></p>
+        </div>
+    </div>
+</div>
+{% endblock %}

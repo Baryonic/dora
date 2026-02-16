@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <h1 class="my-4 text-center">Photo Gallery</h1>
+    <div class="row text-center text-lg-left">
+        {% for image in images %}
+        <div class="col-lg-3 col-md-4 col-6">
+            <a href="#" class="d-block mb-4 h-100">
+                <img class="img-fluid img-thumbnail" src="{{ url_for('static', filename='images/' + image) }}" alt="Room Image">
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+    <p class="text-center text-muted">Note: Add your 25 images to the 'static/images' folder and update the 'app.py' route to list them.</p>
+</div>
+{% endblock %}

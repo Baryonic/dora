@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Direct Reservation</h2>
+<p>Book directly with us to secure your room. We will confirm your reservation via email.</p>
+
+<form action="{{ url_for('booking') }}" method="post" class="needs-validation" novalidate>
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label for="name">Full Name</label>
+            <input type="text" class="form-control" id="name" name="name" required>
+        </div>
+        <div class="form-group col-md-6">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="phone">Phone Number (Optional)</label>
+        <input type="tel" class="form-control" id="phone" name="phone">
+    </div>
+    <div class="form-row">
+        <div class="form-group col-md-4">
+            <label for="check_in">Check-in Date</label>
+            <input type="date" class="form-control" id="check_in" name="check_in" required>
+        </div>
+        <div class="form-group col-md-4">
+            <label for="check_out">Check-out Date</label>
+            <input type="date" class="form-control" id="check_out" name="check_out" required>
+        </div>
+        <div class="form-group col-md-4">
+            <label for="guests">Number of Guests</label>
+            <input type="number" class="form-control" id="guests" name="guests" min="1" max="10" value="1" required>
+        </div>
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Submit Reservation Request</button>
+</form>
+{% endblock %}
